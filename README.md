@@ -3,6 +3,9 @@
 <h3 align="center">Timed mock exams and AI interviews for government and IT jobs in India.</h3>
 <p align="center">Sit a full paper against the clock, face an AI interview panel, and get every answer explained with a PDF to revise from.</p>
 
+<p align="center"><a href="https://prashnivo-six.vercel.app/"><img src="https://img.shields.io/badge/Live_site-2438d6?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site" /></a></p>
+<p align="center"><b><a href="https://prashnivo-six.vercel.app/">prashnivo-six.vercel.app</a></b></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js_16-05122A?style=for-the-badge&logo=nextdotjs" alt="Next.js 16" />
   <img src="https://img.shields.io/badge/React_19-05122A?style=for-the-badge&logo=react" alt="React 19" />
@@ -54,6 +57,7 @@ The papers draw from a bank of 255 questions in [`prashnivo/lib/bank`](prashnivo
 | Accounts | Signed JWT in an HTTP-only cookie (`jose`), passwords hashed with `bcryptjs` |
 | AI | Google Gemini, with Groq as an optional backup |
 | Voice | The browser's own speech recognition and speech synthesis |
+| Hosting | [Vercel](https://prashnivo-six.vercel.app/) |
 | PDFs | `pdfkit` to write results (with Hindi and Odia fonts), `unpdf` to read uploads for Groq |
 
 ## 🔍 How it works
